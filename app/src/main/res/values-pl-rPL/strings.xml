@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">quiz o flagach</string>
+    <string name="polecenie">wybierz kolory ktorych nie ma we fladze polski</string>
+</resources>
